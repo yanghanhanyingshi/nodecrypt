@@ -1,9 +1,9 @@
 {
-  "name": "nodecrypt-server",
+  "name": "lingfeng-michat-server",
   "version": "1.0.0",
-  "description": "NodeCrypt Server",
+  "description": "灵风密聊 Server",
   "main": "server.js",
-  "author": "Zoltan Hajdu",
+  "author": "灵风密聊",
   "license": "ISC",
   "dependencies": {
     "ws": "^7.3.1",

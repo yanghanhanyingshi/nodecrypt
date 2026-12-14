@@ -1,5 +1,5 @@
-// 导入 NodeCrypt 模块（加密功能模块）
-// Import the NodeCrypt module (used for encryption)
+// 导入 灵风密聊 加密模块（加密功能模块）
+// Import the LingFeng Miliao encryption module (used for encryption)
 import './NodeCrypt.js';
 
 // 从 util.file.js 中导入设置文件发送的函数
@@ -84,7 +84,7 @@ import {	renderUserList,       // 渲染用户列表 / Render user list
 // Set global configuration parameters
 window.config = {
 	wsAddress: `${window.location.protocol === 'https:' ? 'wss:' : 'ws:'}//${window.location.host}`, // WebSocket 服务器地址 / WebSocket server address
-	//wsAddress: `wss://crypt.works`,
+	//wsAddress: `wss://lingfeng-michat.你的账号.workers.dev`,
 	debug: true                       // 是否开启调试模式 / Enable debug mode
 };
 

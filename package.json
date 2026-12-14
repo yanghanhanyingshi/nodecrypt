@@ -1,7 +1,7 @@
 {
-  "name": "nodecrypt",
+  "name": "lingfeng-michat",
   "version": "1.0.0",
-  "description": "端到端加密房间",
+  "description": "灵风密聊 - 端到端加密房间",
   "main": "worker/index.js",
   "scripts": {
     "build": "vite build",
@@ -12,15 +12,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/shuaiplus/NodeCrypt.git"
+    "url": "git+https://github.com/yanghanhanyingshi/nodecrypt.git"
   },
   "keywords": [],
-  "author": "",
+  "author": "灵风密聊",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/shuaiplus/NodeCrypt/issues"
+    "url": "https://github.com/yanghanhanyingshi/nodecrypt/issues"
   },
-  "homepage": "https://github.com/shuaiplus/NodeCrypt#readme",
+  "homepage": "https://github.com/yanghanhanyingshi/nodecrypt#readme",
   "devDependencies": {
     "autoprefixer": "^10.4.21",
     "cssnano": "^7.0.7",

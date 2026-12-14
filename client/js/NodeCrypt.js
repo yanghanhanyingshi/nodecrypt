@@ -1,5 +1,5 @@
-﻿// NodeCrypt core cryptographic client for secure chat
-// NodeCrypt 安全聊天的核心加密客户端
+﻿// LingFeng Miliao core cryptographic client for secure chat
+// 灵风密聊 安全聊天的核心加密客户端
 
 import {
 	sha256
@@ -17,10 +17,10 @@ import {
 window.Buffer = Buffer;
 
 // Main NodeCrypt class for secure communication
-// 用于安全通信的 NodeCrypt 主类
+// 用于安全通信的灵风密聊加密客户端主类（内部类名保持 NodeCrypt，避免影响调用方）
 class NodeCrypt {
-	// Initialize NodeCrypt instance
-	// 初始化 NodeCrypt 实例
+	// Initialize LingFeng Miliao chat client instance
+	// 初始化加密客户端实例
 	constructor(config = {}, callbacks = {}) {
 		this.config = {
 			rsaPublic: config.rsaPublic || '',

@@ -1,5 +1,5 @@
-// UI logic for NodeCrypt web client
-// NodeCrypt 网页客户端的 UI 逻辑
+// UI logic for LingFeng Miliao web client
+// 灵风密聊 网页客户端的 UI 逻辑
 
 import {
 	createAvatarSVG

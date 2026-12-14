@@ -1,5 +1,5 @@
-// Room management logic for NodeCrypt web client
-// NodeCrypt 网页客户端的房间管理逻辑
+// Room management logic for LingFeng Miliao web client
+// 灵风密聊 网页客户端的房间管理逻辑
 
 import {
 	createAvatarSVG
